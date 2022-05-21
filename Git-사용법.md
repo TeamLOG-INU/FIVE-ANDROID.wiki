@@ -138,7 +138,7 @@ Commit Message는 영어로 작성하는 것을 원칙으로 하되, 의미 전�
    `[CHORE] #20 - delete unnecessary import package`
    `[CHORE] #21 - reformat MainActivity`
 - **MOD** : xml 파일만 수정한 경우
-   `[MOD] #30 - use constraintlayout in activity_main.xml`
+   `[UI] #30 - use constraintlayout in activity_main.xml`
 - **TEST** : 테스트 코드 추가
 
 
